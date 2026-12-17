@@ -1,0 +1,12 @@
+{
+  "name": "OpenEditToFFmpeg",
+  "slug": "openedittoffmpeg",
+  "tagline": "Convert an edit plan (EDL CSV) into ready ffmpeg cut, zoom and caption-burn commands.",
+  "creator": "Sajidur",
+  "website": "https://alltoolfree.site",
+  "ebook": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "related_page": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "primary": "#ea580c",
+  "accent": "#ffedd5",
+  "initials": "OE"
+}
